@@ -11,8 +11,12 @@
 <meta property="og:description" content="CarScreen puts clocks, the date, countdowns, photos and the moon on your CarPlay screen with 21 themes, and plays a sound when your iPhone connects to your car.">
 <meta property="og:url" content="https://jub27.github.io/carscreen/">
 <meta name="apple-itunes-app" content="app-id=6834423420">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "CarScreen: Car Widgets", "operatingSystem": "iOS 17 or later; CarPlay widgets need iOS 26 or later", "applicationCategory": "UtilitiesApplication", "description": "CarScreen puts clocks, the date, countdowns, photos and the moon on your CarPlay screen with 21 themes, and plays a sound when your iPhone connects to your car.", "url": "https://jub27.github.io/carscreen/", "installUrl": "https://apps.apple.com/app/id6834423420", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I add widgets to the CarPlay screen?", "acceptedAnswer": {"@type": "Answer", "text": "CarPlay shows widgets from iOS 26 on. Install CarScreen, then on your iPhone open Settings > General > CarPlay, choose your car, tap Widgets and add CarScreen's widgets. The same widgets work on the Home Screen and in StandBy."}}, {"@type": "Question", "name": "Can my iPhone play a sound when it connects to CarPlay?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Choose a connect sound and a disconnect sound in CarScreen (built in, imported, recorded with your own voice or, with Pro, a spoken greeting). Then make a Shortcuts automation for when CarPlay connects that runs CarScreen's \"Play Connect Sound\". The app shows the steps for your iOS version."}}, {"@type": "Question", "name": "Can I show a countdown in the car?", "acceptedAnswer": {"@type": "Answer", "text": "The free CarPlay countdown can follow New Year or count down to a single date you choose. CarScreen Pro adds yearly repeats for custom dates, occasions such as Christmas, Lunar New Year, Ramadan and Easter, and the Lock Screen countdown."}}, {"@type": "Question", "name": "Is CarScreen free?", "acceptedAnswer": {"@type": "Answer", "text": "The download is free with 4 widgets, 2 themes and 2 sounds. CarScreen Pro unlocks every widget, theme and sound, your own photo and voice, the spoken greeting and the Lock Screen widgets. Choose an annual subscription or a one-time purchase. Eligible Apple Accounts may get a one-week free trial with the annual plan."}}, {"@type": "Question", "name": "Which iOS version does it need?", "acceptedAnswer": {"@type": "Answer", "text": "The app runs on iOS 17 or later. CarPlay shows its widgets from iOS 26 on."}}, {"@type": "Question", "name": "Does CarScreen collect data?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no account, no ads and no tracking. Photos, sound files and recordings stay on your iPhone."}}]}</script>
+<link rel="alternate" hreflang="en" href="https://jub27.github.io/carscreen/">
+<link rel="alternate" hreflang="ko" href="https://jub27.github.io/carscreen/ko/">
+<link rel="alternate" hreflang="pt-BR" href="https://jub27.github.io/carscreen/pt-br/">
+<link rel="alternate" hreflang="x-default" href="https://jub27.github.io/carscreen/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "CarScreen: Car Widgets for CarPlay", "operatingSystem": "iOS 17 or later; CarPlay widgets need iOS 26 or later", "applicationCategory": "UtilitiesApplication", "description": "CarScreen puts clocks, the date, countdowns, photos and the moon on your CarPlay screen with 21 themes, and plays a sound when your iPhone connects to your car.", "inLanguage": "en", "url": "https://jub27.github.io/carscreen/", "installUrl": "https://apps.apple.com/app/id6834423420", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How do I add widgets to the CarPlay screen?", "acceptedAnswer": {"@type": "Answer", "text": "CarPlay shows widgets from iOS 26 on. Install CarScreen, then on your iPhone open Settings > General > CarPlay, choose your car, tap Widgets and add CarScreen's widgets. The same widgets work on the Home Screen and in StandBy."}}, {"@type": "Question", "name": "Can my iPhone play a sound when it connects to CarPlay?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Choose a connect sound and a disconnect sound in CarScreen (built in, imported, recorded with your own voice or, with Pro, a spoken greeting). Then make a Shortcuts automation for when CarPlay connects that runs CarScreen's \"Play Connect Sound\". The app shows the steps for your iOS version."}}, {"@type": "Question", "name": "Can I show a countdown in the car?", "acceptedAnswer": {"@type": "Answer", "text": "The free CarPlay countdown can follow New Year or count down to a single date you choose. CarScreen Pro adds yearly repeats for custom dates, occasions such as Christmas, Lunar New Year, Ramadan and Easter, and the Lock Screen countdown."}}, {"@type": "Question", "name": "Is CarScreen free?", "acceptedAnswer": {"@type": "Answer", "text": "The download is free with 4 widgets, 2 themes and 2 sounds. CarScreen Pro unlocks every widget, theme and sound, your own photo and voice, the spoken greeting and the Lock Screen widgets. Choose an annual subscription or a one-time purchase. Eligible Apple Accounts may get a one-week free trial with the annual plan."}}, {"@type": "Question", "name": "Which iOS version does it need?", "acceptedAnswer": {"@type": "Answer", "text": "The app runs on iOS 17 or later. CarPlay shows its widgets from iOS 26 on."}}, {"@type": "Question", "name": "Does CarScreen collect data?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no account, no ads and no tracking. Photos, sound files and recordings stay on your iPhone."}}]}</script>
 <style>
 :root { color-scheme: light dark; --text: #1d1d1f; --soft: #6e6e73; --line: #d2d2d7; --link: #0066cc; --back: #ffffff; }
 @media (prefers-color-scheme: dark) {
@@ -37,10 +41,11 @@ ul { margin: 0.6rem 0; padding-left: 1.3rem; }
 li { margin: 0.35rem 0; }
 hr { border: 0; border-top: 1px solid var(--line); margin: 3rem 0 0; }
 .store-cta { display: inline-flex; align-items: center; min-height: 44px; padding: 0.35rem 0.85rem; border: 1px solid currentColor; border-radius: 0.45rem; }
+.legacy-locale:not(:target) { display: none; }
 </style>
 </head>
 <body>
-<nav><a href="#en">English</a> · <a href="#ko">한국어</a> · <a href="#pt-BR">Português (Brasil)</a></nav>
+<nav><a href="https://jub27.github.io/carscreen/" lang="en" aria-current="page">English</a> · <a href="https://jub27.github.io/carscreen/ko/" lang="ko">한국어</a> · <a href="https://jub27.github.io/carscreen/pt-br/" lang="pt-BR">Português (Brasil)</a></nav>
 <main>
 <section id="en" lang="en">
 <h1>CarScreen</h1>
@@ -60,10 +65,9 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 3rem 0 0; }
 <p>The app runs on iOS 17 or later. CarPlay shows its widgets from iOS 26 on.</p>
 <h3>Does CarScreen collect data?</h3>
 <p>No. There is no account, no ads and no tracking. Photos, sound files and recordings stay on your iPhone.</p>
-<ul><li><a href="support/#en">Support</a></li><li><a href="privacy/#en">Privacy Policy</a></li></ul>
+<ul><li><a href="https://jub27.github.io/carscreen/support/#en">Support</a></li><li><a href="https://jub27.github.io/carscreen/privacy/#en">Privacy Policy</a></li></ul>
 </section>
-<hr>
-<section id="ko" lang="ko">
+<section id="ko" lang="ko" class="legacy-locale">
 <h1>CarScreen</h1>
 <p>차 화면에 띄우는 위젯과, 차에 연결될 때 나는 소리를 제공하는 iPhone 앱입니다.</p>
 <p><a class="store-cta" href="https://apps.apple.com/kr/app/apple-store/id6834423420?pt=129637389&amp;ct=website&amp;mt=8"><strong>App Store에서 CarScreen 받기</strong></a></p>
@@ -81,10 +85,9 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 3rem 0 0; }
 <p>앱은 iOS 17 이상에서 돌아가요. 카플레이는 iOS 26부터 위젯을 보여 줘요.</p>
 <h3>CarScreen이 개인정보를 모으나요?</h3>
 <p>아니요. 계정 가입, 광고, 추적이 없고, 사진, 소리 파일, 녹음은 아이폰에만 남아요.</p>
-<ul><li><a href="support/#ko">지원</a></li><li><a href="privacy/#ko">개인정보 처리방침</a></li></ul>
+<ul><li><a href="https://jub27.github.io/carscreen/support/#ko">지원</a></li><li><a href="https://jub27.github.io/carscreen/privacy/#ko">개인정보 처리방침</a></li></ul>
 </section>
-<hr>
-<section id="pt-BR" lang="pt-BR">
+<section id="pt-BR" lang="pt-BR" class="legacy-locale">
 <h1>CarScreen</h1>
 <p>Coloque um relógio no painel do CarPlay e escolha o som que toca quando o iPhone se conecta ao carro.</p>
 <p><a class="store-cta" href="https://apps.apple.com/br/app/apple-store/id6834423420?pt=129637389&amp;ct=website&amp;mt=8"><strong>Baixar o CarScreen na App Store</strong></a></p>
@@ -96,11 +99,11 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 3rem 0 0; }
 <p>O app funciona a partir do iOS 17. Você pode usar os widgets na Tela de Início e configurar sons no app Atalhos. Os widgets na tela do carro exigem o iOS 26 ou posterior.</p>
 <h3>Como escolho o som que toca ao conectar?</h3>
 <p>Na aba Sons, escolha um som e ouça a prévia. Depois abra a aba Guia para criar a automação do CarPlay no app Atalhos. O guia mostra as etapas para a versão do iOS instalada no seu iPhone.</p>
-<ul><li><a href="support/#pt-BR">Suporte</a></li><li><a href="privacy/#pt-BR">Política de privacidade</a></li></ul>
+<ul><li><a href="https://jub27.github.io/carscreen/support/#pt-BR">Suporte</a></li><li><a href="https://jub27.github.io/carscreen/privacy/#pt-BR">Política de privacidade</a></li></ul>
 </section>
 </main>
 <footer>
-<p><a href="./">CarScreen</a> · <a href="./support/">Support</a> · <a href="./privacy/">Privacy Policy</a></p>
+<p><a href="./">CarScreen</a> · <a href="./support/#en">Support</a> · <a href="./privacy/#en">Privacy Policy</a></p>
 <p>CarPlay and iPhone are trademarks of Apple Inc.</p>
 </footer>
 </body>
